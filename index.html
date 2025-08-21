@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bai+Jamjuree:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;1,200;1,300;1,400;1,500;1,600;1,700&display=swap" rel="stylesheet">
+    <title>A Jornada de Arandor</title>
+</head>
+<body>
+    <main>
+        <div class="passo ativo" id="passo-0">
+            <img src="img/diario" alt="">
+            <p>Durante a noite, você tem uma visão de um dragão flamejante e uma voz misteriosa lhe diz que o Coração de Dragão está em algum lugar distante, em um templo perdido. O que você faz?</p>
+            <button class="btn-proximo" data-proximo="1">Decidir embarcar na jornada imediatamente </button>
+            <button class="btn-proximo" data-proximo="2">Buscar mais informações sobre o artefato
+            </button>
+        </div>
+        <div class="passo" id="passo-1">
+            <p>Você começa sua jornada e logo chega a uma bifurcação: uma estrada direta e tranquila, e uma trilha na floresta sombria. O que fazer?</p>
+            <button class="btn-proximo" data-proximo="3">Seguir pela estrada tranquila</button>
+            <button class="btn-proximo" data-proximo="4">Optar pela trilha na floresta sombria</button>
+        </div>
+        <div class="passo" id="passo-2">
+            <p>Você decide buscar mais informações, mas descobre que poucos sabem sobre o Coração de Dragão. A história termina aqui, Você segue pela estrada tranquila e logo encontra uma aldeia. Um viajante lhe oferece uma pista sobre o templo perdido. O que faz?</p>
+            <button class="btn-proximo" data-proximo="5"> Aceitar a ajuda do viajante</button>
+            <button class="btn-proximo" data-proximo="6">Ignorar o viajante e continuar a jornada</button>
+        </div>
+        <div class="passo" id="passo-3">
+            <p>Você segue pela floresta sombria e encontra uma cabana misteriosa. </p>
+            <button class="btn-proximo" data-proximo="7">O que fazer?</button>
+        </div>
+
+        <div class="passo" id="passo-4">
+            <img src="amuleto.webp" alt="imagem voltando para casa e desitindo da aventura">
+            <p>O viajante lhe dá um amuleto, dizendo que ele te protegerá de perigos. </p>
+        </div>
+
+        <div class="passo" id="passo-5">
+            <p> Você segue com ele.</p>
+            <button class="btn-proximo" data-proximo="7">Entrar no deserto mágico</button>
+        </div>
+
+        <div class="passo" id="passo-6">
+            <p>Você decide seguir sem ajuda, mas logo se perde na floresta, enfrentando muitos perigos</p>
+            <button class="btn-proximo" data-proximo="8">Procurar por um abrigo</button>
+        </div>
+
+        <div class="passo" id="passo-7">
+            <p>Dentro da cabana, um mago misterioso oferece ajuda em troca de uma tarefa. O que fazer?</p>
+            <button class="btn-proximo" data-proximo="9">Aceitar a ajuda do mago</button>
+            <button class="btn-proximo" data-proximo="10">Recusar e seguir sozinho</button>
+        </div>
+
+        <div class="passo" id="passo-8">
+            <p>Após descansar no abrigo, você segue até o templo, sentindo uma tensão crescente. O caminho é claro e silencioso.</p>
+            <button class="btn-proximo" data-proximo="7">Chegando à entrada, você encontra uma grande porta de pedra adornada com símbolos antigos, que se abre com um estrondo.</button>
+        </div>
+
+        <div class="passo" id="passo-9">
+            <p>Dentro, o templo é sombrio e misterioso. Você ouve um som distante, como um sussurro vindo do fundo.</p>
+            <button class="btn-proximo" data-proximo="11">No caminho, você ativa uma armadilha: lanças começam a cair, e o chão se move, criando obstáculos perigosos.</button>
+        </div>
+
+        <div class="passo" id="passo-10">
+            <p>Com agilidade, você desvia das armadilhas e chega a uma sala iluminada, onde o Coração de Dragão brilha no altar.</p>
+            <button class="btn-proximo" data-proximo="12">Quando se aproxima, o dragão protetor surge, imenso e imponente. Ele exige que você prove sua sabedoria.</button>
+        </div>
+
+        <div class="passo" id="passo-11">
+            <img src="colar-de-pedra-da-lua-iluminada-641089.webp
+            " alt="encontrando uma cidade maravilhosa perdida no Amazonas">
+            <p>O dragão faz uma pergunta enigmática: "Qual é o verdadeiro poder do Coração de Dragão?"</p>
+        </div>
+
+        <div class="passo" id="passo-12">
+            <p>Você responde com sabedoria: "O poder está na sabedoria de quem o usa." O dragão parece impressionado, O dragão se curva e permite que você pegue o Coração de Dragão, antes de desaparecer nas sombras do templo.</p>
+            <button class="btn-proximo" data-proximo="11">E você se torna o novo guardião do artefato, com a responsabilidade de usá-lo com sabedoria.</button>
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
